@@ -1,4 +1,4 @@
-# -jagtaptejas9923
+# jagtaptejas9923
 
 Hi, I'm a Computer Science Engineering Student 👋
 
