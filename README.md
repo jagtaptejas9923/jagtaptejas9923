@@ -6,7 +6,7 @@
 
 ✨ Welcome to My GitHub Profile! ✨
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Passionate+About+Programming;Learning+Python+%26+SQL;Exploring+AI+%26+Analytics;Always+Learning+Something+New!" /></div>---
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Passionate+About+Programming;Learning+Python+%26+DSA;Exploring+AI+%26+Analytics;Always+Learning+Something+New!" /></div>---
 
 🚀 About Me
 
@@ -14,9 +14,9 @@
 
 💡 Interested in Artificial Intelligence, Machine Learning & Data Analytics
 
-🌱 Currently Learning Data Structures & Algorithms
+🌱 Currently Learning Data Structures & Algorithms (DSA)
 
-💻 Exploring Python, SQL & Web Development
+🐍 Currently Learning Python
 
 🎯 Goal: Become a Skilled Software Developer
 
@@ -30,22 +30,30 @@
 
 <img src="https://skillicons.dev/icons?i=python,mysql,html,css,js&theme=dark"/>⚙️ Tools & Technologies
 
-<img src="https://skillicons.dev/icons?i=github,vscode,git&theme=dark"/></div>📚 Core Computer Science Subjects
+<img src="https://skillicons.dev/icons?i=github,vscode,git&theme=dark"/></div>---
 
-<div align="center">"DBMS" (https://img.shields.io/badge/DBMS-Database-blue?style=for-the-badge)
-"DSA" (https://img.shields.io/badge/DSA-Algorithms-purple?style=for-the-badge)
-"OS" (https://img.shields.io/badge/Operating_Systems-Core-orange?style=for-the-badge)
+📚 My Learning Journey
 
-</div>---
-
-🧠 Areas of Interest
-
-<div align="center">"Artificial Intelligence" (https://img.shields.io/badge/Artificial_Intelligence-Exploring-blueviolet?style=for-the-badge&logo=ai)
-"Machine Learning" (https://img.shields.io/badge/Machine_Learning-Exploring-blue?style=for-the-badge&logo=python)
-"Data Analytics" (https://img.shields.io/badge/Data_Analytics-Exploring-orange?style=for-the-badge&logo=googleanalytics)
-"Web Development" (https://img.shields.io/badge/Web_Development-Learning-green?style=for-the-badge&logo=html5)
+<div align="center">Subject| What I'm Learning
+🗄️ DBMS| Understanding databases and SQL queries
+🧩 DSA| Improving logic and problem-solving skills
+💻 Programming| Practicing Python and writing clean code
+⚙️ Computer Fundamentals| Building strong computer science basics
 
 </div>---
+
+🧠 What Excites Me
+
+<details>
+<summary>🤖 Artificial Intelligence</summary>Interested in understanding how AI works and how it can solve real-world problems.
+
+</details><details>
+<summary>📊 Data Analytics</summary>Exploring how data can be used to discover useful insights and support decisions.
+
+</details><details>
+<summary>🧠 Machine Learning</summary>Curious about how machines learn from data and make predictions.
+
+</details>---
 
 📊 My GitHub Goals
 
