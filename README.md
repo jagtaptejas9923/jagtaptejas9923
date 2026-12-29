@@ -37,5 +37,5 @@ I'm a B.Tech Computer Science Engineering student passionate about programming, 
 
 📫 Connect With Me
 
-- GitHub: "Your GitHub Profile" (YOUR_GITHUB_LINK)
-- LinkedIn: "Your LinkedIn Profile" (YOUR_LINKEDIN_LINK)
+- GitHub: (https://github.com/jagtaptejas9923)
+- LinkedIn: (https://www.linkedin.com/in/tejas-jagtap-56342a38b)
