@@ -1,5 +1,3 @@
-# jagtaptejas9923
-
 Hi, I'm a Computer Science Engineering Student 👋
 
 💻 Aspiring Software Developer | AI & Analytics Enthusiast
